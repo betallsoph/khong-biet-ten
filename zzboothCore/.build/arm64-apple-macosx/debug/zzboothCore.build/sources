@@ -1,0 +1,13 @@
+/Volumes/990evo/xcode/projects/zzbooth/zzboothCore/Sources/zzboothCore/Models/Frame.swift
+/Volumes/990evo/xcode/projects/zzbooth/zzboothCore/Sources/zzboothCore/Models/PrintOrder.swift
+/Volumes/990evo/xcode/projects/zzbooth/zzboothCore/Sources/zzboothCore/Models/Session.swift
+/Volumes/990evo/xcode/projects/zzbooth/zzboothCore/Sources/zzboothCore/Services/BurstCaptureBuffer.swift
+/Volumes/990evo/xcode/projects/zzbooth/zzboothCore/Sources/zzboothCore/Services/CameraDeviceDiscovery.swift
+/Volumes/990evo/xcode/projects/zzbooth/zzboothCore/Sources/zzboothCore/Services/CameraEngine.swift
+/Volumes/990evo/xcode/projects/zzbooth/zzboothCore/Sources/zzboothCore/Services/FilterPipeline.swift
+/Volumes/990evo/xcode/projects/zzbooth/zzboothCore/Sources/zzboothCore/Services/GestureRecognizer.swift
+/Volumes/990evo/xcode/projects/zzbooth/zzboothCore/Sources/zzboothCore/Services/PhotoStore.swift
+/Volumes/990evo/xcode/projects/zzbooth/zzboothCore/Sources/zzboothCore/Services/SharedMetalContext.swift
+/Volumes/990evo/xcode/projects/zzbooth/zzboothCore/Sources/zzboothCore/Services/VisionPipeline.swift
+/Volumes/990evo/xcode/projects/zzbooth/zzboothCore/Sources/zzboothCore/zzboothSchema.swift
+/Volumes/990evo/xcode/projects/zzbooth/zzboothCore/.build/arm64-apple-macosx/debug/zzboothCore.build/DerivedSources/resource_bundle_accessor.swift

@@ -1,0 +1,424 @@
+{
+  "builtTestProducts" : [
+
+  ],
+  "copyCommands" : {
+    "/Volumes/990evo/xcode/projects/zzbooth/zzboothCore/.build/arm64-apple-macosx/debug/zzboothCore_zzboothCore.bundle/default.metallib" : {
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Volumes/990evo/xcode/projects/zzbooth/zzboothCore/Sources/zzboothCore/Resources/default.metallib"
+        }
+      ],
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Volumes/990evo/xcode/projects/zzbooth/zzboothCore/.build/arm64-apple-macosx/debug/zzboothCore_zzboothCore.bundle/default.metallib"
+        }
+      ]
+    }
+  },
+  "explicitTargetDependencyImportCheckingMode" : {
+    "none" : {
+
+    }
+  },
+  "generatedSourceTargetSet" : [
+
+  ],
+  "pluginDescriptions" : [
+
+  ],
+  "swiftCommands" : {
+    "C.zzboothCore-arm64-apple-macosx-debug.module" : {
+      "executable" : "/Volumes/990evo/xcode/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "fileList" : "/Volumes/990evo/xcode/projects/zzbooth/zzboothCore/.build/arm64-apple-macosx/debug/zzboothCore.build/sources",
+      "importPath" : "/Volumes/990evo/xcode/projects/zzbooth/zzboothCore/.build/arm64-apple-macosx/debug/Modules",
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Volumes/990evo/xcode/projects/zzbooth/zzboothCore/Sources/zzboothCore/Models/Frame.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/990evo/xcode/projects/zzbooth/zzboothCore/Sources/zzboothCore/Models/PrintOrder.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/990evo/xcode/projects/zzbooth/zzboothCore/Sources/zzboothCore/Models/Session.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/990evo/xcode/projects/zzbooth/zzboothCore/Sources/zzboothCore/Services/BurstCaptureBuffer.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/990evo/xcode/projects/zzbooth/zzboothCore/Sources/zzboothCore/Services/CameraDeviceDiscovery.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/990evo/xcode/projects/zzbooth/zzboothCore/Sources/zzboothCore/Services/CameraEngine.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/990evo/xcode/projects/zzbooth/zzboothCore/Sources/zzboothCore/Services/FilterPipeline.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/990evo/xcode/projects/zzbooth/zzboothCore/Sources/zzboothCore/Services/GestureRecognizer.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/990evo/xcode/projects/zzbooth/zzboothCore/Sources/zzboothCore/Services/PhotoStore.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/990evo/xcode/projects/zzbooth/zzboothCore/Sources/zzboothCore/Services/SharedMetalContext.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/990evo/xcode/projects/zzbooth/zzboothCore/Sources/zzboothCore/Services/VisionPipeline.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/990evo/xcode/projects/zzbooth/zzboothCore/Sources/zzboothCore/zzboothSchema.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/990evo/xcode/projects/zzbooth/zzboothCore/.build/arm64-apple-macosx/debug/zzboothCore.build/DerivedSources/resource_bundle_accessor.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/990evo/xcode/projects/zzbooth/zzboothCore/.build/arm64-apple-macosx/debug/swift-version--5E974DBD84EF13FD.txt"
+        },
+        {
+          "kind" : "virtual",
+          "name" : "<zzboothCore-arm64-apple-macosx-debug.module-resources>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/990evo/xcode/projects/zzbooth/zzboothCore/.build/arm64-apple-macosx/debug/zzboothCore.build/sources"
+        }
+      ],
+      "isLibrary" : true,
+      "moduleName" : "zzboothCore",
+      "moduleOutputPath" : "/Volumes/990evo/xcode/projects/zzbooth/zzboothCore/.build/arm64-apple-macosx/debug/Modules/zzboothCore.swiftmodule",
+      "objects" : [
+        "/Volumes/990evo/xcode/projects/zzbooth/zzboothCore/.build/arm64-apple-macosx/debug/zzboothCore.build/Frame.swift.o",
+        "/Volumes/990evo/xcode/projects/zzbooth/zzboothCore/.build/arm64-apple-macosx/debug/zzboothCore.build/PrintOrder.swift.o",
+        "/Volumes/990evo/xcode/projects/zzbooth/zzboothCore/.build/arm64-apple-macosx/debug/zzboothCore.build/Session.swift.o",
+        "/Volumes/990evo/xcode/projects/zzbooth/zzboothCore/.build/arm64-apple-macosx/debug/zzboothCore.build/BurstCaptureBuffer.swift.o",
+        "/Volumes/990evo/xcode/projects/zzbooth/zzboothCore/.build/arm64-apple-macosx/debug/zzboothCore.build/CameraDeviceDiscovery.swift.o",
+        "/Volumes/990evo/xcode/projects/zzbooth/zzboothCore/.build/arm64-apple-macosx/debug/zzboothCore.build/CameraEngine.swift.o",
+        "/Volumes/990evo/xcode/projects/zzbooth/zzboothCore/.build/arm64-apple-macosx/debug/zzboothCore.build/FilterPipeline.swift.o",
+        "/Volumes/990evo/xcode/projects/zzbooth/zzboothCore/.build/arm64-apple-macosx/debug/zzboothCore.build/GestureRecognizer.swift.o",
+        "/Volumes/990evo/xcode/projects/zzbooth/zzboothCore/.build/arm64-apple-macosx/debug/zzboothCore.build/PhotoStore.swift.o",
+        "/Volumes/990evo/xcode/projects/zzbooth/zzboothCore/.build/arm64-apple-macosx/debug/zzboothCore.build/SharedMetalContext.swift.o",
+        "/Volumes/990evo/xcode/projects/zzbooth/zzboothCore/.build/arm64-apple-macosx/debug/zzboothCore.build/VisionPipeline.swift.o",
+        "/Volumes/990evo/xcode/projects/zzbooth/zzboothCore/.build/arm64-apple-macosx/debug/zzboothCore.build/zzboothSchema.swift.o",
+        "/Volumes/990evo/xcode/projects/zzbooth/zzboothCore/.build/arm64-apple-macosx/debug/zzboothCore.build/resource_bundle_accessor.swift.o"
+      ],
+      "otherArguments" : [
+        "-target",
+        "arm64-apple-macosx26.0",
+        "-incremental",
+        "-enable-batch-mode",
+        "-serialize-diagnostics",
+        "-index-store-path",
+        "/Volumes/990evo/xcode/projects/zzbooth/zzboothCore/.build/arm64-apple-macosx/debug/index/store",
+        "-Onone",
+        "-enable-testing",
+        "-j10",
+        "-DSWIFT_PACKAGE",
+        "-DDEBUG",
+        "-DSWIFT_MODULE_RESOURCE_BUNDLE_AVAILABLE",
+        "-module-cache-path",
+        "/Volumes/990evo/xcode/projects/zzbooth/zzboothCore/.build/arm64-apple-macosx/debug/ModuleCache",
+        "-parseable-output",
+        "-parse-as-library",
+        "-emit-objc-header",
+        "-emit-objc-header-path",
+        "/Volumes/990evo/xcode/projects/zzbooth/zzboothCore/.build/arm64-apple-macosx/debug/zzboothCore.build/include/zzboothCore-Swift.h",
+        "-swift-version",
+        "6",
+        "-default-isolation",
+        "MainActor",
+        "-plugin-path",
+        "/Volumes/990evo/xcode/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing",
+        "-sdk",
+        "/Volumes/990evo/xcode/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk",
+        "-F",
+        "/Volumes/990evo/xcode/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-I",
+        "/Volumes/990evo/xcode/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-L",
+        "/Volumes/990evo/xcode/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-g",
+        "-Xcc",
+        "-isysroot",
+        "-Xcc",
+        "/Volumes/990evo/xcode/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk",
+        "-Xcc",
+        "-F",
+        "-Xcc",
+        "/Volumes/990evo/xcode/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-Xcc",
+        "-fPIC",
+        "-Xcc",
+        "-g",
+        "-package-name",
+        "zzboothcore"
+      ],
+      "outputFileMapPath" : "/Volumes/990evo/xcode/projects/zzbooth/zzboothCore/.build/arm64-apple-macosx/debug/zzboothCore.build/output-file-map.json",
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Volumes/990evo/xcode/projects/zzbooth/zzboothCore/.build/arm64-apple-macosx/debug/zzboothCore.build/Frame.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/990evo/xcode/projects/zzbooth/zzboothCore/.build/arm64-apple-macosx/debug/zzboothCore.build/PrintOrder.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/990evo/xcode/projects/zzbooth/zzboothCore/.build/arm64-apple-macosx/debug/zzboothCore.build/Session.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/990evo/xcode/projects/zzbooth/zzboothCore/.build/arm64-apple-macosx/debug/zzboothCore.build/BurstCaptureBuffer.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/990evo/xcode/projects/zzbooth/zzboothCore/.build/arm64-apple-macosx/debug/zzboothCore.build/CameraDeviceDiscovery.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/990evo/xcode/projects/zzbooth/zzboothCore/.build/arm64-apple-macosx/debug/zzboothCore.build/CameraEngine.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/990evo/xcode/projects/zzbooth/zzboothCore/.build/arm64-apple-macosx/debug/zzboothCore.build/FilterPipeline.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/990evo/xcode/projects/zzbooth/zzboothCore/.build/arm64-apple-macosx/debug/zzboothCore.build/GestureRecognizer.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/990evo/xcode/projects/zzbooth/zzboothCore/.build/arm64-apple-macosx/debug/zzboothCore.build/PhotoStore.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/990evo/xcode/projects/zzbooth/zzboothCore/.build/arm64-apple-macosx/debug/zzboothCore.build/SharedMetalContext.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/990evo/xcode/projects/zzbooth/zzboothCore/.build/arm64-apple-macosx/debug/zzboothCore.build/VisionPipeline.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/990evo/xcode/projects/zzbooth/zzboothCore/.build/arm64-apple-macosx/debug/zzboothCore.build/zzboothSchema.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/990evo/xcode/projects/zzbooth/zzboothCore/.build/arm64-apple-macosx/debug/zzboothCore.build/resource_bundle_accessor.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/990evo/xcode/projects/zzbooth/zzboothCore/.build/arm64-apple-macosx/debug/Modules/zzboothCore.swiftmodule"
+        }
+      ],
+      "prepareForIndexing" : false,
+      "sources" : [
+        "/Volumes/990evo/xcode/projects/zzbooth/zzboothCore/Sources/zzboothCore/Models/Frame.swift",
+        "/Volumes/990evo/xcode/projects/zzbooth/zzboothCore/Sources/zzboothCore/Models/PrintOrder.swift",
+        "/Volumes/990evo/xcode/projects/zzbooth/zzboothCore/Sources/zzboothCore/Models/Session.swift",
+        "/Volumes/990evo/xcode/projects/zzbooth/zzboothCore/Sources/zzboothCore/Services/BurstCaptureBuffer.swift",
+        "/Volumes/990evo/xcode/projects/zzbooth/zzboothCore/Sources/zzboothCore/Services/CameraDeviceDiscovery.swift",
+        "/Volumes/990evo/xcode/projects/zzbooth/zzboothCore/Sources/zzboothCore/Services/CameraEngine.swift",
+        "/Volumes/990evo/xcode/projects/zzbooth/zzboothCore/Sources/zzboothCore/Services/FilterPipeline.swift",
+        "/Volumes/990evo/xcode/projects/zzbooth/zzboothCore/Sources/zzboothCore/Services/GestureRecognizer.swift",
+        "/Volumes/990evo/xcode/projects/zzbooth/zzboothCore/Sources/zzboothCore/Services/PhotoStore.swift",
+        "/Volumes/990evo/xcode/projects/zzbooth/zzboothCore/Sources/zzboothCore/Services/SharedMetalContext.swift",
+        "/Volumes/990evo/xcode/projects/zzbooth/zzboothCore/Sources/zzboothCore/Services/VisionPipeline.swift",
+        "/Volumes/990evo/xcode/projects/zzbooth/zzboothCore/Sources/zzboothCore/zzboothSchema.swift",
+        "/Volumes/990evo/xcode/projects/zzbooth/zzboothCore/.build/arm64-apple-macosx/debug/zzboothCore.build/DerivedSources/resource_bundle_accessor.swift"
+      ],
+      "tempsPath" : "/Volumes/990evo/xcode/projects/zzbooth/zzboothCore/.build/arm64-apple-macosx/debug/zzboothCore.build",
+      "wholeModuleOptimization" : false
+    }
+  },
+  "swiftFrontendCommands" : {
+
+  },
+  "swiftTargetScanArgs" : {
+    "zzboothCore" : [
+      "/Volumes/990evo/xcode/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "-module-name",
+      "zzboothCore",
+      "-package-name",
+      "zzboothcore",
+      "-c",
+      "/Volumes/990evo/xcode/projects/zzbooth/zzboothCore/Sources/zzboothCore/Models/Frame.swift",
+      "/Volumes/990evo/xcode/projects/zzbooth/zzboothCore/Sources/zzboothCore/Models/PrintOrder.swift",
+      "/Volumes/990evo/xcode/projects/zzbooth/zzboothCore/Sources/zzboothCore/Models/Session.swift",
+      "/Volumes/990evo/xcode/projects/zzbooth/zzboothCore/Sources/zzboothCore/Services/BurstCaptureBuffer.swift",
+      "/Volumes/990evo/xcode/projects/zzbooth/zzboothCore/Sources/zzboothCore/Services/CameraDeviceDiscovery.swift",
+      "/Volumes/990evo/xcode/projects/zzbooth/zzboothCore/Sources/zzboothCore/Services/CameraEngine.swift",
+      "/Volumes/990evo/xcode/projects/zzbooth/zzboothCore/Sources/zzboothCore/Services/FilterPipeline.swift",
+      "/Volumes/990evo/xcode/projects/zzbooth/zzboothCore/Sources/zzboothCore/Services/GestureRecognizer.swift",
+      "/Volumes/990evo/xcode/projects/zzbooth/zzboothCore/Sources/zzboothCore/Services/PhotoStore.swift",
+      "/Volumes/990evo/xcode/projects/zzbooth/zzboothCore/Sources/zzboothCore/Services/SharedMetalContext.swift",
+      "/Volumes/990evo/xcode/projects/zzbooth/zzboothCore/Sources/zzboothCore/Services/VisionPipeline.swift",
+      "/Volumes/990evo/xcode/projects/zzbooth/zzboothCore/Sources/zzboothCore/zzboothSchema.swift",
+      "/Volumes/990evo/xcode/projects/zzbooth/zzboothCore/.build/arm64-apple-macosx/debug/zzboothCore.build/DerivedSources/resource_bundle_accessor.swift",
+      "-I",
+      "/Volumes/990evo/xcode/projects/zzbooth/zzboothCore/.build/arm64-apple-macosx/debug/Modules",
+      "-target",
+      "arm64-apple-macosx26.0",
+      "-incremental",
+      "-enable-batch-mode",
+      "-serialize-diagnostics",
+      "-index-store-path",
+      "/Volumes/990evo/xcode/projects/zzbooth/zzboothCore/.build/arm64-apple-macosx/debug/index/store",
+      "-Onone",
+      "-enable-testing",
+      "-j10",
+      "-DSWIFT_PACKAGE",
+      "-DDEBUG",
+      "-DSWIFT_MODULE_RESOURCE_BUNDLE_AVAILABLE",
+      "-module-cache-path",
+      "/Volumes/990evo/xcode/projects/zzbooth/zzboothCore/.build/arm64-apple-macosx/debug/ModuleCache",
+      "-parseable-output",
+      "-parse-as-library",
+      "-emit-objc-header",
+      "-emit-objc-header-path",
+      "/Volumes/990evo/xcode/projects/zzbooth/zzboothCore/.build/arm64-apple-macosx/debug/zzboothCore.build/include/zzboothCore-Swift.h",
+      "-swift-version",
+      "6",
+      "-default-isolation",
+      "MainActor",
+      "-plugin-path",
+      "/Volumes/990evo/xcode/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing",
+      "-sdk",
+      "/Volumes/990evo/xcode/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk",
+      "-F",
+      "/Volumes/990evo/xcode/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-I",
+      "/Volumes/990evo/xcode/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-L",
+      "/Volumes/990evo/xcode/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-g",
+      "-Xcc",
+      "-isysroot",
+      "-Xcc",
+      "/Volumes/990evo/xcode/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk",
+      "-Xcc",
+      "-F",
+      "-Xcc",
+      "/Volumes/990evo/xcode/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-Xcc",
+      "-fPIC",
+      "-Xcc",
+      "-g",
+      "-package-name",
+      "zzboothcore",
+      "-driver-use-frontend-path",
+      "/Volumes/990evo/xcode/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc"
+    ]
+  },
+  "targetDependencyMap" : {
+    "zzboothCore" : [
+
+    ]
+  },
+  "testDiscoveryCommands" : {
+
+  },
+  "testEntryPointCommands" : {
+
+  },
+  "traitConfiguration" : {
+    "default" : {
+
+    }
+  },
+  "writeCommands" : {
+    "/Volumes/990evo/xcode/projects/zzbooth/zzboothCore/.build/arm64-apple-macosx/debug/swift-version--5E974DBD84EF13FD.txt" : {
+      "alwaysOutOfDate" : true,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<swift-get-version>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/990evo/xcode/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc"
+        }
+      ],
+      "outputFilePath" : "/Volumes/990evo/xcode/projects/zzbooth/zzboothCore/.build/arm64-apple-macosx/debug/swift-version--5E974DBD84EF13FD.txt"
+    },
+    "/Volumes/990evo/xcode/projects/zzbooth/zzboothCore/.build/arm64-apple-macosx/debug/zzboothCore.build/sources" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<sources-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/990evo/xcode/projects/zzbooth/zzboothCore/Sources/zzboothCore/Models/Frame.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/990evo/xcode/projects/zzbooth/zzboothCore/Sources/zzboothCore/Models/PrintOrder.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/990evo/xcode/projects/zzbooth/zzboothCore/Sources/zzboothCore/Models/Session.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/990evo/xcode/projects/zzbooth/zzboothCore/Sources/zzboothCore/Services/BurstCaptureBuffer.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/990evo/xcode/projects/zzbooth/zzboothCore/Sources/zzboothCore/Services/CameraDeviceDiscovery.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/990evo/xcode/projects/zzbooth/zzboothCore/Sources/zzboothCore/Services/CameraEngine.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/990evo/xcode/projects/zzbooth/zzboothCore/Sources/zzboothCore/Services/FilterPipeline.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/990evo/xcode/projects/zzbooth/zzboothCore/Sources/zzboothCore/Services/GestureRecognizer.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/990evo/xcode/projects/zzbooth/zzboothCore/Sources/zzboothCore/Services/PhotoStore.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/990evo/xcode/projects/zzbooth/zzboothCore/Sources/zzboothCore/Services/SharedMetalContext.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/990evo/xcode/projects/zzbooth/zzboothCore/Sources/zzboothCore/Services/VisionPipeline.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/990evo/xcode/projects/zzbooth/zzboothCore/Sources/zzboothCore/zzboothSchema.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/990evo/xcode/projects/zzbooth/zzboothCore/.build/arm64-apple-macosx/debug/zzboothCore.build/DerivedSources/resource_bundle_accessor.swift"
+        }
+      ],
+      "outputFilePath" : "/Volumes/990evo/xcode/projects/zzbooth/zzboothCore/.build/arm64-apple-macosx/debug/zzboothCore.build/sources"
+    }
+  }
+}
